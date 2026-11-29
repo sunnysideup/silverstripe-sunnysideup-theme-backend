@@ -3,7 +3,6 @@
 namespace Sunnysideup\SunnysideupThemeBackend\Extensions;
 
 use SilverStripe\Core\Extension;
-use Override;
 use Psr\SimpleCache\CacheInterface;
 use SilverStripe\Control\Controller;
 use SilverStripe\Control\Director;
@@ -94,7 +93,6 @@ class PageExtension extends Extension implements Flushable
         return $fields;
     }
 
-    #[Override]
     public function onBeforeWrite()
     {
         $owner = $this->getOwner();

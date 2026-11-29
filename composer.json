@@ -10,7 +10,7 @@
         "Theme"
     ],
     "require": {
-        "php": ">=8.3",
+        "php": "^8.3",
         "silverstripe/cms": "^6.0",
         "sunnysideup/silverstripe-verbosefields": "dev-main"
     },
