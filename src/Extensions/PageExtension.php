@@ -3,7 +3,6 @@
 namespace Sunnysideup\SunnysideupThemeBackend\Extensions;
 
 use SilverStripe\Core\Extension;
-use Override;
 use Psr\SimpleCache\CacheInterface;
 use SilverStripe\Control\Controller;
 use SilverStripe\Control\Director;
