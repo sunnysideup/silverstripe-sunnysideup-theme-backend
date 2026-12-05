@@ -8,13 +8,9 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/sunnysideup-theme-backend/d/monthly)](https://packagist.org/packages/sunnysideup/sunnysideup-theme-backend)
 
 
-## Documentation
+## TL;DR
 
-
-
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/sunnysideup-theme-backend/classes.xhtml)
+Nothing to add here.
 
 
 ## Requirements
